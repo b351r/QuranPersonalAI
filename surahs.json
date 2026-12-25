@@ -1,0 +1,686 @@
+[
+  {
+    "surah": 1,
+    "nameEn": "Al-Fātiḥah",
+    "nameAr": "الفَاتِحة",
+    "ayahs": 7
+  },
+  {
+    "surah": 2,
+    "nameEn": "Al-Baqarah",
+    "nameAr": "البَقَرَة",
+    "ayahs": 286
+  },
+  {
+    "surah": 3,
+    "nameEn": "Āl-‘Imrān",
+    "nameAr": "آل عِمران",
+    "ayahs": 200
+  },
+  {
+    "surah": 4,
+    "nameEn": "An-Nisā’",
+    "nameAr": "النِّسَاء",
+    "ayahs": 176
+  },
+  {
+    "surah": 5,
+    "nameEn": "Al-Mā’idah",
+    "nameAr": "المَائدة",
+    "ayahs": 120
+  },
+  {
+    "surah": 6,
+    "nameEn": "Al-An‘ām",
+    "nameAr": "الأنعَام",
+    "ayahs": 165
+  },
+  {
+    "surah": 7,
+    "nameEn": "Al-A‘rāf",
+    "nameAr": "الأعرَاف",
+    "ayahs": 206
+  },
+  {
+    "surah": 8,
+    "nameEn": "Al-Anfāl",
+    "nameAr": "الأنفَال",
+    "ayahs": 75
+  },
+  {
+    "surah": 9,
+    "nameEn": "At-Taubah",
+    "nameAr": "التوبَة",
+    "ayahs": 129
+  },
+  {
+    "surah": 10,
+    "nameEn": "Yūnus",
+    "nameAr": "يُونس",
+    "ayahs": 109
+  },
+  {
+    "surah": 11,
+    "nameEn": "Hūd",
+    "nameAr": "هُود",
+    "ayahs": 123
+  },
+  {
+    "surah": 12,
+    "nameEn": "Yūsuf",
+    "nameAr": "يُوسُف",
+    "ayahs": 111
+  },
+  {
+    "surah": 13,
+    "nameEn": "Ar-Ra‘d",
+    "nameAr": "الرَّعد",
+    "ayahs": 43
+  },
+  {
+    "surah": 14,
+    "nameEn": "Ibrāhīm",
+    "nameAr": "إبراهِيم",
+    "ayahs": 52
+  },
+  {
+    "surah": 15,
+    "nameEn": "Al-Ḥijr",
+    "nameAr": "الحِجر",
+    "ayahs": 99
+  },
+  {
+    "surah": 16,
+    "nameEn": "An-Naḥl",
+    "nameAr": "النَّحل",
+    "ayahs": 128
+  },
+  {
+    "surah": 17,
+    "nameEn": "Al-Isrā’",
+    "nameAr": "الإسرَاء",
+    "ayahs": 111
+  },
+  {
+    "surah": 18,
+    "nameEn": "Al-Kahf",
+    "nameAr": "الكَهف",
+    "ayahs": 110
+  },
+  {
+    "surah": 19,
+    "nameEn": "Maryam",
+    "nameAr": "مَريَم",
+    "ayahs": 98
+  },
+  {
+    "surah": 20,
+    "nameEn": "Ṭā-Hā",
+    "nameAr": "طه",
+    "ayahs": 135
+  },
+  {
+    "surah": 21,
+    "nameEn": "Al-Anbiyā’",
+    "nameAr": "الأنبيَاء",
+    "ayahs": 112
+  },
+  {
+    "surah": 22,
+    "nameEn": "Al-Ḥajj",
+    "nameAr": "الحج",
+    "ayahs": 78
+  },
+  {
+    "surah": 23,
+    "nameEn": "Al-Mu’minūn",
+    "nameAr": "المؤمنُون",
+    "ayahs": 118
+  },
+  {
+    "surah": 24,
+    "nameEn": "An-Nūr",
+    "nameAr": "النور",
+    "ayahs": 64
+  },
+  {
+    "surah": 25,
+    "nameEn": "Al-Furqān",
+    "nameAr": "الفُرقَان",
+    "ayahs": 77
+  },
+  {
+    "surah": 26,
+    "nameEn": "Ash-Shu‘arā’",
+    "nameAr": "الشعراء",
+    "ayahs": 227
+  },
+  {
+    "surah": 27,
+    "nameEn": "An-Naml",
+    "nameAr": "النَّمل",
+    "ayahs": 93
+  },
+  {
+    "surah": 28,
+    "nameEn": "Al-Qaṣaṣ",
+    "nameAr": "القَصَص",
+    "ayahs": 88
+  },
+  {
+    "surah": 29,
+    "nameEn": "Al-‘Ankabūt",
+    "nameAr": "العَنكبُوت",
+    "ayahs": 69
+  },
+  {
+    "surah": 30,
+    "nameEn": "Ar-Rūm",
+    "nameAr": "الرُّوم",
+    "ayahs": 60
+  },
+  {
+    "surah": 31,
+    "nameEn": "Luqmān",
+    "nameAr": "لُقمَان",
+    "ayahs": 34
+  },
+  {
+    "surah": 32,
+    "nameEn": "As-Sajdah",
+    "nameAr": "السَّجدة",
+    "ayahs": 30
+  },
+  {
+    "surah": 33,
+    "nameEn": "Al-Aḥzāb",
+    "nameAr": "الأحزَاب",
+    "ayahs": 73
+  },
+  {
+    "surah": 34,
+    "nameEn": "Saba’",
+    "nameAr": "سَبإ",
+    "ayahs": 54
+  },
+  {
+    "surah": 35,
+    "nameEn": "Fāṭir",
+    "nameAr": "فَاطِر",
+    "ayahs": 45
+  },
+  {
+    "surah": 36,
+    "nameEn": "Yā-Sīn",
+    "nameAr": "يسٓ",
+    "ayahs": 83
+  },
+  {
+    "surah": 37,
+    "nameEn": "Aṣ-Ṣāffāt",
+    "nameAr": "الصَّافَات",
+    "ayahs": 182
+  },
+  {
+    "surah": 38,
+    "nameEn": "Ṣād",
+    "nameAr": "صٓ",
+    "ayahs": 88
+  },
+  {
+    "surah": 39,
+    "nameEn": "Az-Zumar",
+    "nameAr": "الزُّمَر",
+    "ayahs": 75
+  },
+  {
+    "surah": 40,
+    "nameEn": "Ghāfir",
+    "nameAr": "غَافِر",
+    "ayahs": 85
+  },
+  {
+    "surah": 41,
+    "nameEn": "Fuṣṣilat",
+    "nameAr": "فُصِّلَت",
+    "ayahs": 54
+  },
+  {
+    "surah": 42,
+    "nameEn": "Ash-Shūra",
+    "nameAr": "الشُّوري",
+    "ayahs": 53
+  },
+  {
+    "surah": 43,
+    "nameEn": "Az-Zukhruf",
+    "nameAr": "الزُّخرُف",
+    "ayahs": 89
+  },
+  {
+    "surah": 44,
+    "nameEn": "Ad-Dukhān",
+    "nameAr": "الدُّخان",
+    "ayahs": 59
+  },
+  {
+    "surah": 45,
+    "nameEn": "Al-Jāthiyah",
+    "nameAr": "الجاثِية",
+    "ayahs": 37
+  },
+  {
+    "surah": 46,
+    "nameEn": "Al-Aḥqāf",
+    "nameAr": "الأحقَاف",
+    "ayahs": 35
+  },
+  {
+    "surah": 47,
+    "nameEn": "Muḥammad",
+    "nameAr": "مُحمد",
+    "ayahs": 38
+  },
+  {
+    "surah": 48,
+    "nameEn": "Al-Fatḥ",
+    "nameAr": "الفَتح",
+    "ayahs": 29
+  },
+  {
+    "surah": 49,
+    "nameEn": "Al-Ḥujurāt",
+    "nameAr": "الحُجُرَات",
+    "ayahs": 18
+  },
+  {
+    "surah": 50,
+    "nameEn": "Qāf",
+    "nameAr": "قٓ",
+    "ayahs": 45
+  },
+  {
+    "surah": 51,
+    "nameEn": "Adh-Dhāriyāt",
+    "nameAr": "الذَّاريَات",
+    "ayahs": 60
+  },
+  {
+    "surah": 52,
+    "nameEn": "Aṭ-Ṭūr",
+    "nameAr": "الطُّور",
+    "ayahs": 49
+  },
+  {
+    "surah": 53,
+    "nameEn": "An-Najm",
+    "nameAr": "النَّجم",
+    "ayahs": 62
+  },
+  {
+    "surah": 54,
+    "nameEn": "Al-Qamar",
+    "nameAr": "القَمَر",
+    "ayahs": 55
+  },
+  {
+    "surah": 55,
+    "nameEn": "Ar-Raḥmān",
+    "nameAr": "الرَّحمٰن",
+    "ayahs": 78
+  },
+  {
+    "surah": 56,
+    "nameEn": "Al-Wāqi‘ah",
+    "nameAr": "الوَاقِعة",
+    "ayahs": 96
+  },
+  {
+    "surah": 57,
+    "nameEn": "Al-Ḥadīd",
+    "nameAr": "الحدِيد",
+    "ayahs": 29
+  },
+  {
+    "surah": 58,
+    "nameEn": "Al-Mujādilah",
+    "nameAr": "المُجَادلة",
+    "ayahs": 22
+  },
+  {
+    "surah": 59,
+    "nameEn": "Al-Ḥashr",
+    "nameAr": "الحَشر",
+    "ayahs": 24
+  },
+  {
+    "surah": 60,
+    "nameEn": "Al-Mumtaḥanah",
+    "nameAr": "المُمتَحنَة",
+    "ayahs": 13
+  },
+  {
+    "surah": 61,
+    "nameEn": "Aṣ-Ṣaff",
+    "nameAr": "الصَّف",
+    "ayahs": 14
+  },
+  {
+    "surah": 62,
+    "nameEn": "Al-Jumu‘ah",
+    "nameAr": "الجُمعَة",
+    "ayahs": 11
+  },
+  {
+    "surah": 63,
+    "nameEn": "Al-Munāfiqūn",
+    "nameAr": "المُنَافِقُونَ",
+    "ayahs": 11
+  },
+  {
+    "surah": 64,
+    "nameEn": "At-Taghābun",
+    "nameAr": "التغَابُن",
+    "ayahs": 18
+  },
+  {
+    "surah": 65,
+    "nameEn": "Aṭ-Ṭalāq",
+    "nameAr": "الطَّلَاق",
+    "ayahs": 12
+  },
+  {
+    "surah": 66,
+    "nameEn": "At-Taḥrīm",
+    "nameAr": "التَّحرِيم",
+    "ayahs": 12
+  },
+  {
+    "surah": 67,
+    "nameEn": "Al-Mulk",
+    "nameAr": "المُلك",
+    "ayahs": 30
+  },
+  {
+    "surah": 68,
+    "nameEn": "Al-Qalam",
+    "nameAr": "القَلَم",
+    "ayahs": 52
+  },
+  {
+    "surah": 69,
+    "nameEn": "Al-Ḥāqqah",
+    "nameAr": "الحَاقة",
+    "ayahs": 52
+  },
+  {
+    "surah": 70,
+    "nameEn": "Al-Ma‘ārij",
+    "nameAr": "المَعَارج",
+    "ayahs": 44
+  },
+  {
+    "surah": 71,
+    "nameEn": "Nūḥ",
+    "nameAr": "نُوح",
+    "ayahs": 28
+  },
+  {
+    "surah": 72,
+    "nameEn": "Al-Jinn",
+    "nameAr": "الجِن",
+    "ayahs": 28
+  },
+  {
+    "surah": 73,
+    "nameEn": "Al-Muzzammil",
+    "nameAr": "المُزمل",
+    "ayahs": 20
+  },
+  {
+    "surah": 74,
+    "nameEn": "Al-Muddaththir",
+    "nameAr": "المُدثر",
+    "ayahs": 56
+  },
+  {
+    "surah": 75,
+    "nameEn": "Al-Qiyāmah",
+    "nameAr": "القِيَامة",
+    "ayahs": 40
+  },
+  {
+    "surah": 76,
+    "nameEn": "Al-Insān",
+    "nameAr": "الإنسَان",
+    "ayahs": 31
+  },
+  {
+    "surah": 77,
+    "nameEn": "Al-Mursalāt",
+    "nameAr": "المُرسَلات",
+    "ayahs": 50
+  },
+  {
+    "surah": 78,
+    "nameEn": "An-Naba’",
+    "nameAr": "النَّبَإ",
+    "ayahs": 40
+  },
+  {
+    "surah": 79,
+    "nameEn": "An-Nāzi‘āt",
+    "nameAr": "النَّازعَات",
+    "ayahs": 46
+  },
+  {
+    "surah": 80,
+    "nameEn": "‘Abasa",
+    "nameAr": "عَبَسَ",
+    "ayahs": 42
+  },
+  {
+    "surah": 81,
+    "nameEn": "At-Takwīr",
+    "nameAr": "التَّكوير",
+    "ayahs": 29
+  },
+  {
+    "surah": 82,
+    "nameEn": "Al-Infiṭār",
+    "nameAr": "الانفِطَار",
+    "ayahs": 19
+  },
+  {
+    "surah": 83,
+    "nameEn": "Al-Muṭaffifīn",
+    "nameAr": "المُطَففين",
+    "ayahs": 36
+  },
+  {
+    "surah": 84,
+    "nameEn": "Al-Inshiqāq",
+    "nameAr": "الانشِقَاق",
+    "ayahs": 25
+  },
+  {
+    "surah": 85,
+    "nameEn": "Al-Burūj",
+    "nameAr": "البُرُوج",
+    "ayahs": 22
+  },
+  {
+    "surah": 86,
+    "nameEn": "Aṭ-Ṭāriq",
+    "nameAr": "الطَّارق",
+    "ayahs": 17
+  },
+  {
+    "surah": 87,
+    "nameEn": "Al-A‘lā",
+    "nameAr": "الأعلى",
+    "ayahs": 19
+  },
+  {
+    "surah": 88,
+    "nameEn": "Al-Ghāshiyah",
+    "nameAr": "الغَاشِية",
+    "ayahs": 26
+  },
+  {
+    "surah": 89,
+    "nameEn": "Al-Fajr",
+    "nameAr": "الفَجر",
+    "ayahs": 30
+  },
+  {
+    "surah": 90,
+    "nameEn": "Al-Balad",
+    "nameAr": "البَلَد",
+    "ayahs": 20
+  },
+  {
+    "surah": 91,
+    "nameEn": "Ash-Shams",
+    "nameAr": "الشَّمس",
+    "ayahs": 15
+  },
+  {
+    "surah": 92,
+    "nameEn": "Al-Lail",
+    "nameAr": "اللَّيل",
+    "ayahs": 21
+  },
+  {
+    "surah": 93,
+    "nameEn": "Aḍ-Ḍuḥā",
+    "nameAr": "الضُّحى",
+    "ayahs": 11
+  },
+  {
+    "surah": 94,
+    "nameEn": "Ash-Sharḥ",
+    "nameAr": "الشَّرح",
+    "ayahs": 8
+  },
+  {
+    "surah": 95,
+    "nameEn": "At-Tīn",
+    "nameAr": "التِّين",
+    "ayahs": 8
+  },
+  {
+    "surah": 96,
+    "nameEn": "Al-‘Alaq",
+    "nameAr": "العَلَق",
+    "ayahs": 19
+  },
+  {
+    "surah": 97,
+    "nameEn": "Al-Qadr",
+    "nameAr": "القَدر",
+    "ayahs": 5
+  },
+  {
+    "surah": 98,
+    "nameEn": "Al-Bayyinah",
+    "nameAr": "البَينَة",
+    "ayahs": 8
+  },
+  {
+    "surah": 99,
+    "nameEn": "Az-Zalzalah",
+    "nameAr": "الزَّلزَلة",
+    "ayahs": 8
+  },
+  {
+    "surah": 100,
+    "nameEn": "Al-‘Ādiyāt",
+    "nameAr": "العَاديَات",
+    "ayahs": 11
+  },
+  {
+    "surah": 101,
+    "nameEn": "Al-Qāri‘ah",
+    "nameAr": "القَارعَة",
+    "ayahs": 11
+  },
+  {
+    "surah": 102,
+    "nameEn": "At-Takāthur",
+    "nameAr": "التَّكاثُر",
+    "ayahs": 8
+  },
+  {
+    "surah": 103,
+    "nameEn": "Al-‘Aṣr",
+    "nameAr": "العَصر",
+    "ayahs": 3
+  },
+  {
+    "surah": 104,
+    "nameEn": "Al-Humazah",
+    "nameAr": "الهُمَزة",
+    "ayahs": 9
+  },
+  {
+    "surah": 105,
+    "nameEn": "Al-Fīl",
+    "nameAr": "الفِيل",
+    "ayahs": 5
+  },
+  {
+    "surah": 106,
+    "nameEn": "Quraish",
+    "nameAr": "قُرَيش",
+    "ayahs": 4
+  },
+  {
+    "surah": 107,
+    "nameEn": "Al-Mā‘ūn",
+    "nameAr": "المَاعُون",
+    "ayahs": 7
+  },
+  {
+    "surah": 108,
+    "nameEn": "Al-Kauthar",
+    "nameAr": "الكَوثر",
+    "ayahs": 3
+  },
+  {
+    "surah": 109,
+    "nameEn": "Al-Kāfirūn",
+    "nameAr": "الكافِرون",
+    "ayahs": 6
+  },
+  {
+    "surah": 110,
+    "nameEn": "An-Naṣr",
+    "nameAr": "النَّصر",
+    "ayahs": 3
+  },
+  {
+    "surah": 111,
+    "nameEn": "Al-Masad",
+    "nameAr": "المَسَد",
+    "ayahs": 5
+  },
+  {
+    "surah": 112,
+    "nameEn": "Al-Ikhlāṣ",
+    "nameAr": "الإخلَاص",
+    "ayahs": 4
+  },
+  {
+    "surah": 113,
+    "nameEn": "Al-Falaq",
+    "nameAr": "الفَلَق",
+    "ayahs": 5
+  },
+  {
+    "surah": 114,
+    "nameEn": "An-Nās",
+    "nameAr": "النَّاس",
+    "ayahs": 6
+  }
+]

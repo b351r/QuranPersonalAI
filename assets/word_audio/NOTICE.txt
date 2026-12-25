@@ -1,0 +1,4 @@
+Quran Word-By-Word Audio Dataset (Mujawwad)
+Source: https://huggingface.co/datasets/zaibihassan/Quranic-Word-By-Word-Audio-Data
+Mirror: https://github.com/nandxorandor/al-muqri/tree/main/reference_audio/mujawwad
+Dataset declares Apache-2.0. Individual Opus bytes are unchanged; repackaged into a contiguous binary and index.
